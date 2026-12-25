@@ -1,7 +1,8 @@
 # Prism Zero
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Prism Zero — generate locally, verify explicitly, train deliberately." width="100%">
+  <img src="docs/branding/hero-dark.svg#gh-dark-mode-only" alt="Prism Zero — Generate, verify and curate locally." width="100%">
+  <img src="docs/branding/hero-light.svg#gh-light-mode-only" alt="Prism Zero — Generate, verify and curate locally." width="100%">
 </p>
 
 An offline-first Python toolkit that generates candidate solutions, checks explicit symbolic rules, retries rejected candidates, and curates accepted examples for local LoRA supervised fine-tuning (SFT).
@@ -13,6 +14,8 @@ No hosted model API or API key is required. Model weights, dependencies, hardwar
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Local models](#use-a-local-model) · [Verification](#what-the-verifiers-check) · [Training](#train-a-local-lora-adapter) · [Evaluation](#evaluation) · [Contributing](CONTRIBUTING.md)
 
 **Fastest way to try it:** create a virtual environment, install \`.[dev]\`, then run \`python examples/quickstart.py\`. This uses the deterministic scripted demo and does not download model weights. See [Quick start](#quick-start) for exact commands.
+
+[Quick start](#quick-start) · [Workflow](#how-it-works) · [Evaluation](#evaluation) · [Artwork](docs/branding/README.md)
 
 ## What it does
 
@@ -241,3 +244,4 @@ For an airgapped system, prepare and transfer a wheelhouse, build tooling, and m
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md), add negative regressions, and report exact commands and outcomes. Never execute generated code inside a verifier. Remove private data before sharing logs or datasets.
 
 [MIT licensed](LICENSE). Models, datasets, and dependencies retain their own terms.
+
