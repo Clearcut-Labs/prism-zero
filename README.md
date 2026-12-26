@@ -14,6 +14,10 @@ No hosted model API or API key is required. Model weights, dependencies, hardwar
 
 **Fastest way to try it:** create a virtual environment, install \`.[dev]\`, then run \`python examples/quickstart.py\`. This uses the deterministic scripted demo and does not download model weights. See [Quick start](#quick-start) for exact commands.
 
+## Choose a first run
+
+Use the [scripted quickstart](#quick-start) to see the generate, check and curate flow without model downloads. For local model work, read [Use a local model](#use-a-local-model) and the [validation record](VALIDATION.md) before preparing training data.
+
 ## What it does
 
 | Step | Behavior |
